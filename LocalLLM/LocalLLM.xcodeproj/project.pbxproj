@@ -1,0 +1,484 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AD7D8C2E7B9C4A1D9B3E6A20 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = AD7D8C2D7B9C4A1D9B3E6A21 /* ZIPFoundation */; };
+		SD7D8C2E7B9C4A1D9B3E6A12 /* StableDiffusion in Frameworks */ = {isa = PBXBuildFile; productRef = SD7D8C2D7B9C4A1D9B3E6A11 /* StableDiffusion */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AC05A9A32FB964790080792F /* LocalLLM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalLLM.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AC05A9A52FB964790080792F /* LocalLLM */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LocalLLM;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AC05A9A02FB964790080792F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				SD7D8C2E7B9C4A1D9B3E6A12 /* StableDiffusion in Frameworks */,
+				AD7D8C2E7B9C4A1D9B3E6A20 /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AC05A99A2FB964790080792F = {
+			isa = PBXGroup;
+			children = (
+				AC05A9A52FB964790080792F /* LocalLLM */,
+				AC05A9A42FB964790080792F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AC05A9A42FB964790080792F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AC05A9A32FB964790080792F /* LocalLLM.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AC05A9A22FB964790080792F /* LocalLLM */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC05A9B02FB9647A0080792F /* Build configuration list for PBXNativeTarget "LocalLLM" */;
+			buildPhases = (
+				AC05A99F2FB964790080792F /* Sources */,
+				AC05A9A02FB964790080792F /* Frameworks */,
+				AC05A9A12FB964790080792F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AC05A9A52FB964790080792F /* LocalLLM */,
+			);
+			name = LocalLLM;
+			packageProductDependencies = (
+				SD7D8C2D7B9C4A1D9B3E6A11 /* StableDiffusion */,
+				AD7D8C2D7B9C4A1D9B3E6A21 /* ZIPFoundation */,
+			);
+			productName = LocalLLM;
+			productReference = AC05A9A32FB964790080792F /* LocalLLM.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AC05A99B2FB964790080792F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					AC05A9A22FB964790080792F = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = AC05A99E2FB964790080792F /* Build configuration list for PBXProject "LocalLLM" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AC05A99A2FB964790080792F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				SD7D8C2C7B9C4A1D9B3E6A10 /* XCRemoteSwiftPackageReference "ml-stable-diffusion" */,
+				AD7D8C2C7B9C4A1D9B3E6A22 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AC05A9A42FB964790080792F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC05A9A22FB964790080792F /* LocalLLM */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC05A9A12FB964790080792F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AC05A99F2FB964790080792F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AC05A9AE2FB9647A0080792F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4J9Q8T7NEZ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AC05A9AF2FB9647A0080792F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4J9Q8T7NEZ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AC05A9B12FB9647A0080792F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4J9Q8T7NEZ;
+				ENABLE_PREVIEWS = YES;
+				EXCLUDED_SOURCE_FILE_NAMES = (
+					"ggml/src/ggml-cann/*",
+					"ggml/src/ggml-cuda/*",
+					"ggml/src/ggml-hexagon/*",
+					"ggml/src/ggml-hip/*",
+					"ggml/src/ggml-musa/*",
+					"ggml/src/ggml-opencl/*",
+					"ggml/src/ggml-openvino/*",
+					"ggml/src/ggml-rpc/*",
+					"ggml/src/ggml-sycl/*",
+					"ggml/src/ggml-virtgpu/*",
+					"ggml/src/ggml-vulkan/*",
+					"ggml/src/ggml-webgpu/*",
+					"ggml/src/ggml-zdnn/*",
+					"ggml/src/ggml-zendnn/*",
+					"ggml/src/ggml-blas/*",
+					"ggml/src/ggml-cpu/amx/*",
+					"ggml/src/ggml-cpu/arch/*",
+					"llama_cpp_src/ggml/src/ggml-cpu/amx/*",
+					"llama_cpp_src/ggml/src/ggml-cpu/arch/*",
+					"ggml/src/*.cu",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+					"GGML_CPU_GENERIC=1",
+					"GGML_USE_CPU=1",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/LocalLLM/llama_cpp_src/include",
+					"$(SRCROOT)/LocalLLM/llama_cpp_src/ggml/include",
+					"$(SRCROOT)/LocalLLM/llama_cpp_src/src",
+					"$(SRCROOT)/LocalLLM/llama_cpp_src/ggml/src",
+					"$(SRCROOT)/LocalLLM/llama_cpp_src/ggml/src/ggml-cpu",
+				);
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DGGML_CPU_GENERIC=1",
+					"-DGGML_USE_CPU=1",
+				);
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(inherited)",
+					"-std=c++17",
+					"-DGGML_CPU_GENERIC=1",
+					"-DGGML_USE_CPU=1",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Accelerate,
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rdvt.LocalLLM;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "LocalLLM/LocalLLM-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AC05A9B22FB9647A0080792F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4J9Q8T7NEZ;
+				ENABLE_PREVIEWS = YES;
+				EXCLUDED_SOURCE_FILE_NAMES = (
+					"ggml/src/ggml-cann/*",
+					"ggml/src/ggml-cuda/*",
+					"ggml/src/ggml-hexagon/*",
+					"ggml/src/ggml-hip/*",
+					"ggml/src/ggml-musa/*",
+					"ggml/src/ggml-opencl/*",
+					"ggml/src/ggml-openvino/*",
+					"ggml/src/ggml-rpc/*",
+					"ggml/src/ggml-sycl/*",
+					"ggml/src/ggml-virtgpu/*",
+					"ggml/src/ggml-vulkan/*",
+					"ggml/src/ggml-webgpu/*",
+					"ggml/src/ggml-zdnn/*",
+					"ggml/src/ggml-zendnn/*",
+					"ggml/src/ggml-blas/*",
+					"ggml/src/ggml-cpu/amx/*",
+					"ggml/src/ggml-cpu/arch/*",
+					"llama_cpp_src/ggml/src/ggml-cpu/amx/*",
+					"llama_cpp_src/ggml/src/ggml-cpu/arch/*",
+					"ggml/src/*.cu",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"GGML_CPU_GENERIC=1",
+					"GGML_USE_CPU=1",
+					"NDEBUG=1",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/LocalLLM/llama_cpp_src/include",
+					"$(SRCROOT)/LocalLLM/llama_cpp_src/ggml/include",
+					"$(SRCROOT)/LocalLLM/llama_cpp_src/src",
+					"$(SRCROOT)/LocalLLM/llama_cpp_src/ggml/src",
+					"$(SRCROOT)/LocalLLM/llama_cpp_src/ggml/src/ggml-cpu",
+				);
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-O3",
+					"-DNDEBUG",
+					"-DGGML_USE_CPU=1",
+				);
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(inherited)",
+					"-std=c++17",
+					"-O3",
+					"-DNDEBUG",
+					"-DGGML_USE_CPU=1",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Accelerate,
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rdvt.LocalLLM;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "LocalLLM/LocalLLM-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AC05A99E2FB964790080792F /* Build configuration list for PBXProject "LocalLLM" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC05A9AE2FB9647A0080792F /* Debug */,
+				AC05A9AF2FB9647A0080792F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC05A9B02FB9647A0080792F /* Build configuration list for PBXNativeTarget "LocalLLM" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC05A9B12FB9647A0080792F /* Debug */,
+				AC05A9B22FB9647A0080792F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AD7D8C2C7B9C4A1D9B3E6A22 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.0;
+			};
+		};
+		SD7D8C2C7B9C4A1D9B3E6A10 /* XCRemoteSwiftPackageReference "ml-stable-diffusion" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/ml-stable-diffusion";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AD7D8C2D7B9C4A1D9B3E6A21 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AD7D8C2C7B9C4A1D9B3E6A22 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+		SD7D8C2D7B9C4A1D9B3E6A11 /* StableDiffusion */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = SD7D8C2C7B9C4A1D9B3E6A10 /* XCRemoteSwiftPackageReference "ml-stable-diffusion" */;
+			productName = StableDiffusion;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AC05A99B2FB964790080792F /* Project object */;
+}
